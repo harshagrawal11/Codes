@@ -1,5 +1,3 @@
-I am the GitHub Copilot Chat Assistant.
-
 File summary
 - Purpose: Computes and prints the Longest Common Subsequence (LCS) of two input strings and its length using dynamic programming and backpointers.
 - Language: Java
